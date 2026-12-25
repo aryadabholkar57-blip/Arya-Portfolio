@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #faf8ff;
+    color: #29213d;
+    line-height: 1.7;
+}
+
+/* Navigation */
+header {
+    background: #35205c;
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #d8b4fe;
+}
+
+/* Home */
+.hero {
+    min-height: 480px;
+    padding: 110px 10%;
+    background: linear-gradient(135deg, #35205c, #7650a8);
+    color: white;
+}
+
+.welcome {
+    color: #e9d5ff;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 12px 0;
+}
+
+.hero h2 {
+    color: #e9d5ff;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e9d5ff;
+    color: #35205c;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    padding: 65px 10%;
+}
+
+section h2 {
+    color: #512d82;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* Skills */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 18px;
+}
+
+.card, .project {
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(53,32,92,0.08);
+    margin-bottom: 18px;
+}
+
+.card {
+    text-align: center;
+    font-weight: bold;
+    border-bottom: 3px solid #9565c5;
+}
+
+.project h3 {
+    color: #68409a;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #35205c;
+    color: white;
+}
+
+/* Mobile responsive */
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+}
